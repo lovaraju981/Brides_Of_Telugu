@@ -1,0 +1,1 @@
+﻿Scaffold-DbContext "Host=ls-996583d3c90846c9cc33ee53eb71ac2ed7fe0c23.cfe6k4kc83a0.ap-south-1.rds.amazonaws.com;Database=postgres;Username=heitsadmin;Password=bridesoftelugudb123" Npgsql.EntityFrameworkCore.PostgreSQL -OutputDir Models -Context AppDbContext -Force
